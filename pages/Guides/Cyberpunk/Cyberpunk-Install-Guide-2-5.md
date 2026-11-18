@@ -7,6 +7,9 @@ description: Install Guide for Cyberpunk 2077 version 2.5
 
 [**BACK TO CYBERPUNK GUIDE INDEX**](Cyberpunk)
 
+
+{% include callout.html type="important" content="Guide is probably outdated...again.  Ask in the RenoDX Cyberpunk 2077 channel for help."%}
+
 {% include callout.html type="important" content="<b>Instructions below assume you're not using any other mods, including optiscaler.  Please do not submit bug reports until testing with no other mods installed.</b>
 
 WE ARE NOT RESPONSIBLE FOR TROUBLESHOOTING YOUR MODLIST!!!"%}
