@@ -36,7 +36,7 @@ sidebar: false
 1. Back within Wolvenkit click on `Tools` (location on the top bar of Wolvenkit), then click on `Import Tool`
 1. Check all the LUTs you want to import, then select one of them and change the following import settings:
     - Texture Group: TEXG_Generic_LUT
-    - Raw Format: TRF_HDRFloat
+    - Raw Format: TRF_HDRFloat (use this setting even for SDR LUTs)
     - Compression: TCM_None
     - Uncheck the rest of the import settings.
 1. Before clicking Import, click the `Copy Settings` button, which looks like two squares on top of each other.
